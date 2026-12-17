@@ -17,6 +17,7 @@ classification is backed by a verbatim quote.
 | Path | What it is |
 |---|---|
 | [`program-list.md`](program-list.md) | Direct paid programmes and direct VDPs, de-duplicated, with policy links and quotes |
+| [`self-hosted-paid-bug-bounty-100.md`](self-hosted-paid-bug-bounty-100.md) | 100 mid-size self-hosted paid programmes (US/KR/JP/SG/UK/DE) with evidence tiers |
 | [`methodology.md`](methodology.md) | How the data was collected, classified and checked |
 | [`data/classification.tsv`](data/classification.tsv) | Full classified result set (4,424 rows) |
 | [`AGENTS.md`](AGENTS.md) | Operating rules and phase gates |
